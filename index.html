@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="초등학생을 위한 알아보기 쉬운 구구단 앱입니다.">
+    <title>재미있는 구구단 앱!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🎈 신나는 구구단 놀이 🎈</h1>
+            <p>배우고 싶은 단을 선택하세요!</p>
+            
+            <div class="mode-toggle">
+                <span class="mode-label" id="label-learn">학습 모드</span>
+                <label class="switch">
+                    <input type="checkbox" id="quiz-mode-toggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="mode-label" id="label-quiz">퀴즈 모드</span>
+            </div>
+        </header>
+        
+        <div class="number-buttons" id="number-buttons">
+            <!-- Buttons 2 to 9 will be injected here -->
+        </div>
+
+        <main class="table-container" id="table-container" style="display: none;">
+            <h2 id="current-table-title"></h2>
+            <div class="table-grid" id="table-grid">
+                <!-- Multiplication steps will be injected here -->
+            </div>
+        </main>
+        
+        <!-- 사운드 효과 (짧은 비프 및 딩동댕 소리를 base64 로 변환한 예시) -->
+        <audio id="sound-correct" src="data:audio/mp3;base64,//NExAAAAANIAAAAAExBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq//NExAAAAANIAAAAAExBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"></audio> <!-- 실제로는 더 명확한 사운드 적용 예정 -->
+        <audio id="sound-wrong" src="data:audio/mp3;base64,//NExAAAAANIAAAAAExBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq//NExAAAAANIAAAAAExBTUUzLjEwMKqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq"></audio>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
